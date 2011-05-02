@@ -137,4 +137,18 @@ As for types, PODAM supports the following Java types:
 
 *  Classes in the java / javax namespace which provide either a no-argument constructor or a static factory method, with or without arguments
 
+PODAM supports also the following corner cases:
 
+* Inheritance (POJOs / JavaBeans extending other classes, either abstract or not)
+
+* Recursion. A POJO can declare an instance attribute of its type. Currently the nesting level is set to one, but one can change the constant and increase it
+
+PODAM is open source and runs under the MIT license. The full documentation is available on [Jemos PODAM home page](http://www.jemos.eu/projects/podam/)
+
+You can join our community [on Podam Google group](http://groups.google.com/group/podam) and file bugs or requests for enhancements on [Jemos JIRA](http://www.jemos.eu/jira)
+
+I hope you will enjoy PODAM as much as I do. I know for sure that I will start using it at work from tomorrow, which is ultimately the reason why I wrote it.
+
+Happy technology    
+
+ 
