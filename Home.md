@@ -1,5 +1,7 @@
 # Welcome to PODAM wiki!
 
+## Version 2.2.0.RELEASE released!
+
 PODAM main documentation can be found at [PODAM Home Page](http://www.jemos.eu/projects/podam/). 
 
 The most basic usage for PODAM is the following: 
