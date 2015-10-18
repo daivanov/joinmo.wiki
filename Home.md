@@ -8,7 +8,8 @@
 ## Object instantiation with generic types
 
     final PodamFactory factory = new PodamFactoryImpl();
-    MyObject<String, Integer> myObject = factory.manufacturePojo(MyObject.class, String.class, Integer.class);
+    MyObject<String, Integer> myObject
+            = factory.manufacturePojo(MyObject.class, String.class, Integer.class);
 
 ## Object instantiation, which requires a factory
 
